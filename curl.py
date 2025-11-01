@@ -1,0 +1,5 @@
+base_url = 'https://stellarburgers.education-services.ru/'
+login_url = f'{base_url}login'
+profile_url = f'{base_url}account/profile'
+registration_url = f'{base_url}register'
+recovery_password_url = f'{base_url}forgot-password'
